@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
+jupyter
+
+# Opcionais: apenas para comparacao_final.ipynb
+matplotlib
+sentence-transformers
